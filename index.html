@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Day Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <p class="welcome">YOUR PERSONAL SPACE</p>
+                <h1>My Day Planner 🌷</h1>
+                <p class="subtitle">
+                    Organize your day, one step at a time.
+                </p>
+            </div>
+
+            <div class="date-box">
+                <span id="todayDate"></span>
+            </div>
+        </header>
+
+        <!-- Progress Dashboard -->
+        <section class="dashboard">
+
+            <div class="progress-card">
+                <h2>Today's Progress</h2>
+
+                <div class="progress-info">
+                    <span id="progressText">0% completed</span>
+                    <span id="taskCount">0 / 0 tasks</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+                <p class="motivation" id="motivation">
+                    Start your day with one small task.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Add Task -->
+        <section class="task-section">
+
+            <h2>My Tasks</h2>
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to do today?"
+                    required
+                    maxlength="150"
+                >
+
+                <select id="categoryInput">
+                    <option value="Personal">Personal</option>
+                    <option value="University">University</option>
+                    <option value="English">English</option>
+                    <option value="Coding">Coding</option>
+                    <option value="Cabin Crew">Cabin Crew</option>
+                    <option value="Spiritual">Spiritual</option>
+                    <option value="Health">Health</option>
+                </select>
+
+                <select id="priorityInput">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium" selected>
+                        Medium Priority
+                    </option>
+                    <option value="High">High Priority</option>
+                </select>
+
+                <button type="submit" id="addButton">
+                    + Add Task
+                </button>
+
+            </form>
+
+            <!-- Task Filters -->
+            <div class="filters">
+
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="active">
+                    Active
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+
+            </div>
+
+            <!-- Task List -->
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage" class="empty-message">
+                No tasks yet. Add your first task!
+            </p>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Made with love for your daily growth ♡</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
